@@ -47,4 +47,4 @@ New scenarios, translations and corrections are welcome. Issues labelled **good 
 
 Thank you to everyone who has starred the repos and followed along. It helps others find the tools, and we are grateful.
 
-Contact: cryptostrapon@proton.me
+Contact: cryptostrapon@pm.me
