@@ -6,7 +6,7 @@ A free AI crypto scam detector and an open education hub. Everything below is fr
 
 <p align="center"><a href="https://cryptostrapon.github.io/crypto-scam-quiz/"><img src="https://raw.githubusercontent.com/cryptostrapon/crypto-scam-quiz/main/quiz_demo.gif" alt="Crypto scam quiz: pick the safe answer in real scam scenarios" width="640"></a></p>
 
-<p align="center"><a href="https://cryptostrapon.github.io/crypto-scam-quiz/"><b>Take the crypto scam quiz</b></a> · 108 real-life scenarios · free, no sign-up · English and Spanish</p>
+<p align="center"><a href="https://cryptostrapon.github.io/crypto-scam-quiz/"><b>Take the crypto scam quiz</b></a> · 50 real-life scenarios · free, no sign-up · English and Spanish</p>
 
 ## Start here
 
@@ -38,6 +38,7 @@ A free AI crypto scam detector and an open education hub. Everything below is fr
 - Our note on project package manager config files is part of the [Security Alliance (SEAL) Frameworks](https://frameworks.securityalliance.org/devsecops/developer-targeted-intrusions/execution-paths), on the DevSecOps page about execution paths in untrusted code ([PR #680](https://github.com/security-alliance/frameworks/pull/680), named in the [v0.0.3 release notes](https://github.com/security-alliance/frameworks/releases/tag/v0.0.3)).
 - The quiz is listed in [Cybersecurity Educational Resources](https://github.com/CSIRT-MU/edu-resources) by CSIRT-MU, Masaryk University.
 - The scam detector is listed in the [OSINT tool collection](https://github.com/cipher387/osint_stuff_tool_collection) by Cyb_detective, the [Awesome Crypto Tools Directory](https://github.com/CryptoToolsDirectory/Awesome-Crypto-Tools-Directory), and [Awesome Blockchain Security](https://github.com/bunturx/Awesome-Blockchain-Security) ([merged PR #1](https://github.com/bunturx/Awesome-Blockchain-Security/pull/1)).
+- npm-install-audit is listed in [Awesome Cyber Arsenal](https://github.com/DevGreick/awesome-cyber-arsenal) under Supply Chain Security ([merged PR #3](https://github.com/DevGreick/awesome-cyber-arsenal/pull/3)).
 - Our investigations are listed in [Awesome Financial Crime](https://github.com/SKR-35/Awesome-Financial-Crime) and named in its v1.6.0 release notes.
 
 ## Contribute
