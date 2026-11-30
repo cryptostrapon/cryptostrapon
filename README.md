@@ -6,7 +6,7 @@ A free AI crypto scam detector and an open education hub. Everything below is fr
 
 <p align="center"><a href="https://cryptostrapon.github.io/crypto-scam-quiz/"><img src="https://raw.githubusercontent.com/cryptostrapon/crypto-scam-quiz/main/quiz_demo.gif" alt="Crypto scam quiz: pick the safe answer in real scam scenarios" width="640"></a></p>
 
-<p align="center"><a href="https://cryptostrapon.github.io/crypto-scam-quiz/"><b>Take the crypto scam quiz</b></a> · 50 real-life scenarios · free, no sign-up · English and Spanish</p>
+<p align="center"><a href="https://cryptostrapon.github.io/crypto-scam-quiz/"><b>Take the crypto scam quiz</b></a> · 108 real-life scenarios · free, no sign-up · English and Spanish</p>
 
 ## Start here
 
@@ -43,5 +43,7 @@ A free AI crypto scam detector and an open education hub. Everything below is fr
 ## Contribute
 
 New scenarios, translations and corrections are welcome. Issues labelled **good first issue** in npm-install-audit, the quiz and the glossary are a good start; npm-install-audit is also listed on [Up For Grabs](https://up-for-grabs.net) for first-time contributors. Seen a scam that is not covered yet? Post it in [Discussions](https://github.com/cryptostrapon/cryptostrapon-public/discussions).
+
+Thank you to everyone who has starred the repos and followed along. It helps others find the tools, and we are grateful.
 
 Contact: cryptostrapon@proton.me
